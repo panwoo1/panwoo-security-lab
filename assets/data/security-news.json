@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:59:06.594256+00:00",
+  "generated_at": "2026-12-23T05:52:55.832133+00:00",
   "items": [
     {
       "source": "KISA 보안공지",
@@ -230,7 +230,7 @@
       "translateUrl": "",
       "published": "2026-11-04",
       "summary": "",
-      "articleText": "CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 계정 인증 과정에서 발생하는 운영체제 명령어 삽입 취약점 □ 설명 o 지니언스 Genian SSL PNS의 운영체제 명령어 삽입 취약점으로 공격자가 비밀번호 없이 클라이언트 접속 ID만으로 원격에서 임의 명령을 실행할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76146 8.4 High CWE-78 CAPEC-88 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (xenics_auther) 1.0.1 미만 1.0.1 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 [1] https://github.com/genians/security-research/security/advisories/GHSA-2597-v98f-frhj □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76146, Genian SSL PNS 이전 글 CVE-2026-76145 | 지니언스 Genian SSL PNS 권한 관리 미흡 다음 글 CVE-2026-76143 | 지니언스 Genian SSL PNS 2차 인증 우회 목록으로"
+      "articleText": "CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 계정 인증 과정에서 발생하는 운영체제 명령어 삽입 취약점 □ 설명 o 지니언스 Genian SSL PNS의 운영체제 명령어 삽입 취약점으로 공격자가 비밀번호 없이 클라이언트 접속 ID만으로 원격에서 임의 명령을 실행할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76146 8.4 High CWE-78 CAPEC-88 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (xenics_auther) 1.0.1 미만 1.0.1 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 [1] https://github.com/genians/security-research/security/advisories/GHSA-2597-v98f-frhj □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76146, Genian SSL PNS 이전 글 CVE-2026-76144 | 지니언스 Genian SSL PNS 위험한 형식 파일 업로드 다음 글 CVE-2026-76145 | 지니언스 Genian SSL PNS 권한 관리 미흡 목록으로"
     },
     {
       "source": "KISA 취약점정보",
@@ -252,7 +252,7 @@
       "translateUrl": "",
       "published": "2026-11-04",
       "summary": "",
-      "articleText": "CVE-2026-76142 | 지니언스 Genian NAC/ZTNA 내부 인터페이스 접근통제 미흡 2026-10-01 □ 개요 o 지니언스社의 Genian NAC/ZTNA 정책서버에서 발생하는 내부 인터페이스 접근통제 미흡 취약점 □ 설명 o 지니언스 Genian NAC/ZTNA 정책서버의 내부 전용 IPC 엔드포인트에 대한 인증 및 접근통제 미흡으로 공격자가 인증 없이 내부 기능을 호출할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76142 9.3 Critical CWE-284,CWE-306 CAPEC-115 □ 영향을 받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian NAC 5.0.75 LTS Release 135823 이상 ~ 148667 미만 148667 이상 Genian NAC 5.0.85 Release Stable 147181 이상 ~ 148666 미만 148666 이상 Genian NAC 5.0.86 Release 148018 이상 ~ 148665 미만 148665 이상 Genian ZTNA 6.0.35 LTS Release 135814 이상 ~ 148672 미만 148672 이상 Genian ZTNA 6.0.45 Release Stable 147169 이상 ~ 148671 미만 148671 이상 Genian ZTNA 6.0.46 Release 148028 이상 ~ 148670 미만 148670 이상 ※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1] □ 참고사이트 [1] https://docs.genians.com/release/ko/advisories/GN-SA-2026-002.html [2] https://github.com/genians/security-research/security/advisories/GHSA-qf3p-2jpg-3h95 □ 기여자 o 해당 취약점은 지니언스를 통해 김종혁님께서 신고해주셨습니다. □ 작성 : 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76142, Genian NAC/ZTNA 이전 글 CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 다음 글 CVE-2026-76144 | 지니언스 Genian SSL PNS 위험한 형식 파일 업로드 목록으로"
+      "articleText": "CVE-2026-76142 | 지니언스 Genian NAC/ZTNA 내부 인터페이스 접근통제 미흡 2026-10-01 □ 개요 o 지니언스社의 Genian NAC/ZTNA 정책서버에서 발생하는 내부 인터페이스 접근통제 미흡 취약점 □ 설명 o 지니언스 Genian NAC/ZTNA 정책서버의 내부 전용 IPC 엔드포인트에 대한 인증 및 접근통제 미흡으로 공격자가 인증 없이 내부 기능을 호출할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76142 9.3 Critical CWE-284,CWE-306 CAPEC-115 □ 영향을 받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian NAC 5.0.75 LTS Release 135823 이상 ~ 148667 미만 148667 이상 Genian NAC 5.0.85 Release Stable 147181 이상 ~ 148666 미만 148666 이상 Genian NAC 5.0.86 Release 148018 이상 ~ 148665 미만 148665 이상 Genian ZTNA 6.0.35 LTS Release 135814 이상 ~ 148672 미만 148672 이상 Genian ZTNA 6.0.45 Release Stable 147169 이상 ~ 148671 미만 148671 이상 Genian ZTNA 6.0.46 Release 148028 이상 ~ 148670 미만 148670 이상 ※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1] □ 참고사이트 [1] https://docs.genians.com/release/ko/advisories/GN-SA-2026-002.html [2] https://github.com/genians/security-research/security/advisories/GHSA-qf3p-2jpg-3h95 □ 기여자 o 해당 취약점은 지니언스를 통해 김종혁님께서 신고해주셨습니다. □ 작성 : 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76142, Genian NAC/ZTNA 이전 글 CVE-2026-76145 | 지니언스 Genian SSL PNS 권한 관리 미흡 다음 글 CVE-2026-76143 | 지니언스 Genian SSL PNS 2차 인증 우회 목록으로"
     },
     {
       "source": "KISA 취약점정보",
@@ -263,7 +263,7 @@
       "translateUrl": "",
       "published": "2026-11-04",
       "summary": "",
-      "articleText": "CVE-2026-76145 | 지니언스 Genian SSL PNS 권한 관리 미흡 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 사용자 등록 과정에서 발생하는 권한 관리 미흡 취약점 □ 설명 o 지니언스 Genian SSL PNS의 권한 관리 미흡 취약점으로 공격자가 사용자 일괄 등록 시 권한 값 조작을 통해 최고관리자 권한 획득 및 OS 계정 생성이 가능한 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76145 7.5 High CWE-269 CAPEC-233 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (frodo-core) 5.0.0 미만 5.0.0 Genian SSL PNS (watchcat-ui) 5.0.0 미만 5.0.0 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 [1] https://github.com/genians/security-research/security/advisories/GHSA-8mjh-295r-5hf2 □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76145, Genian SSL PNS 이전 글 CVE-2026-76143 | 지니언스 Genian SSL PNS 2차 인증 우회 다음 글 CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 목록으로"
+      "articleText": "CVE-2026-76145 | 지니언스 Genian SSL PNS 권한 관리 미흡 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 사용자 등록 과정에서 발생하는 권한 관리 미흡 취약점 □ 설명 o 지니언스 Genian SSL PNS의 권한 관리 미흡 취약점으로 공격자가 사용자 일괄 등록 시 권한 값 조작을 통해 최고관리자 권한 획득 및 OS 계정 생성이 가능한 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76145 7.5 High CWE-269 CAPEC-233 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (frodo-core) 5.0.0 미만 5.0.0 Genian SSL PNS (watchcat-ui) 5.0.0 미만 5.0.0 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 [1] https://github.com/genians/security-research/security/advisories/GHSA-8mjh-295r-5hf2 □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76145, Genian SSL PNS 이전 글 CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 다음 글 CVE-2026-76142 | 지니언스 Genian NAC/ZTNA 내부 인터페이스 접근통제 미흡 목록으로"
     },
     {
       "source": "KISA 취약점정보",
@@ -274,7 +274,7 @@
       "translateUrl": "",
       "published": "2026-11-04",
       "summary": "",
-      "articleText": "CVE-2026-76144 | 지니언스 Genian SSL PNS 위험한 형식 파일 업로드 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 파일 업로드 과정에서 발생하는 확장자 검증 미흡 취약점 □ 설명 o 지니언스 Genian SSL PNS의 파일 확장자 및 무결성 검증 미흡 취약점으로 공격자가 정식 패치 파일이 아닌 위험한 형식의 파일을 업로드할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76144 1.8 Low CWE-434 CAPEC-650 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (frodo-core) 5.0.0 미만 5.0.0 Genian SSL PNS (watchcat-ui) 5.0.0 미만 5.0.0 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 [1] https://github.com/genians/security-research/security/advisories/GHSA-7c2x-ph7p-5m2f □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76144, Genian SSL PNS 이전 글 CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 다음 글 CVE-2026-76143 | 지니언스 Genian SSL PNS 2차 인증 우회 목록으로"
+      "articleText": "CVE-2026-76144 | 지니언스 Genian SSL PNS 위험한 형식 파일 업로드 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 파일 업로드 과정에서 발생하는 확장자 검증 미흡 취약점 □ 설명 o 지니언스 Genian SSL PNS의 파일 확장자 및 무결성 검증 미흡 취약점으로 공격자가 정식 패치 파일이 아닌 위험한 형식의 파일을 업로드할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76144 1.8 Low CWE-434 CAPEC-650 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (frodo-core) 5.0.0 미만 5.0.0 Genian SSL PNS (watchcat-ui) 5.0.0 미만 5.0.0 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 [1] https://github.com/genians/security-research/security/advisories/GHSA-7c2x-ph7p-5m2f □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76144, Genian SSL PNS 이전 글 CVE-2026-76147 | 지니언스 Genian NAC/ZTNA 원격 코드 실행 다음 글 CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 목록으로"
     },
     {
       "source": "KISA 취약점정보",
@@ -285,7 +285,7 @@
       "translateUrl": "",
       "published": "2026-11-04",
       "summary": "",
-      "articleText": "CVE-2026-76143 | 지니언스 Genian SSL PNS 2차 인증 우회 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 계정 인증 과정에서 발생하는 2차 인증(MFA) 우회 취약점 □ 설명 o 지니언스 Genian SSL PNS의 인가 검증 미흡 취약점으로 공격자가 로그인 요청 파라미터 조작을 통해 2차 인증을 우회할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76143 7.3 High CWE-862 CAPEC-115 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (frodo-core) 5.0.0 미만 5.0.0 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 o [1] https://github.com/genians/security-research/security/advisories/GHSA-gf55-r82f-x8m8 □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76143, Genian SSL PNS 이전 글 CVE-2026-76144 | 지니언스 Genian SSL PNS 위험한 형식 파일 업로드 다음 글 다음 글이 없습니다. 목록으로"
+      "articleText": "CVE-2026-76143 | 지니언스 Genian SSL PNS 2차 인증 우회 2026-10-01 □ 개요 o 지니언스社의 Genian SSL PNS 제품의 계정 인증 과정에서 발생하는 2차 인증(MFA) 우회 취약점 □ 설명 o 지니언스 Genian SSL PNS의 인가 검증 미흡 취약점으로 공격자가 로그인 요청 파라미터 조작을 통해 2차 인증을 우회할 수 있는 취약점 CVE CVSS 심각도 CWE 영향 CVE-2026-76143 7.3 High CWE-862 CAPEC-115 □ 영향받는 제품 및 해결 방안 제품 영향받는 버전 해결 버전 Genian SSL PNS (frodo-core) 5.0.0 미만 5.0.0 ※ 하단의 참고사이트를 확인하여 업데이트 수행 □ 참고사이트 o [1] https://github.com/genians/security-research/security/advisories/GHSA-gf55-r82f-x8m8 □ 작성: 디지털위협대응본부 취약점관리센터 페이스북 트위터 카카오톡 네이버 공유하기 닫기 페이스북 트위터 카카오톡 네이버 링크복사 키워드 CVE-2026-76143, Genian SSL PNS 이전 글 CVE-2026-76147 | 지니언스 Genian NAC/ZTNA 원격 코드 실행 다음 글 CVE-2026-76146 | 지니언스 Genian SSL PNS 운영체제 명령어 삽입 목록으로"
     },
     {
       "source": "KISA 취약점정보",
